@@ -1,0 +1,26 @@
+<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Small anime icons pattern -->
+  <defs>
+    <!-- Star icon -->
+    <path id="star" d="M10,1 L12,7 L18,7 L13,11 L15,17 L10,13 L5,17 L7,11 L2,7 L8,7 Z" fill="white" opacity="0.05"/>
+    
+    <!-- Sakura flower icon -->
+    <path id="sakura" d="M10,0 C12,5 15,8 20,10 C15,12 12,15 10,20 C8,15 5,12 0,10 C5,8 8,5 10,0 Z" fill="white" opacity="0.05"/>
+    
+    <!-- Anime eye icon -->
+    <g id="eye">
+      <ellipse cx="10" cy="10" rx="8" ry="5" fill="white" opacity="0.05"/>
+      <circle cx="10" cy="10" r="3" fill="white" opacity="0.08"/>
+      <circle cx="8" cy="8" r="1" fill="white" opacity="0.1"/>
+    </g>
+  </defs>
+  
+  <!-- Pattern repetition -->
+  <use href="#star" x="5" y="5" />
+  <use href="#sakura" x="30" y="10" />
+  <use href="#eye" x="60" y="15" />
+  <use href="#star" x="80" y="40" />
+  <use href="#sakura" x="15" y="50" />
+  <use href="#eye" x="45" y="70" />
+  <use href="#star" x="75" y="80" />
+</svg>

@@ -1,0 +1,6 @@
+# Hindi AnimeX Robots.txt
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://hindi-anime-x.vercel.app/sitemap.xml
